@@ -16,8 +16,10 @@ Interface Consistency: All components (basic coffee and additions) should share 
 
 # UML Diagram
 
-![alt text](image.png)
+<img width="902" height="617" alt="image" src="https://github.com/user-attachments/assets/60a87764-4051-432d-be4e-3bf1c7fb5c73" />
+
 
 # Output
 
-![alt text](image-1.png)
+<img width="553" height="336" alt="image" src="https://github.com/user-attachments/assets/80c9eac0-5ad2-4d79-9fa6-d244c27178a4" />
+
